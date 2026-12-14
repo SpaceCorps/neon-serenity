@@ -1,3 +1,5 @@
+> **Deprecated.** This repository is archived and no longer maintained. It is kept read-only for reference.
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
